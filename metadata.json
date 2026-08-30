@@ -1,0 +1,6 @@
+{
+  "name": "Screen Recorder Pro",
+  "description": "Professional screen recording application with custom video resolution, audio sources, frame rates, countdown, floating controls, built-in video player, and recordings manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
